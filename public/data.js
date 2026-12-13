@@ -42,7 +42,7 @@
     {
      "nr": 1,
      "namn": "Rakt fram",
-     "intro": "Nivå 1. Kör rakt fram till nöten. Tre steg framåt räcker.",
+     "intro": "Bana 1. Kör rakt fram till nöten. Tre steg framåt räcker.",
      "start": {
       "x": 0,
       "y": 2,
@@ -62,7 +62,7 @@
     {
      "nr": 2,
      "namn": "Sväng vänster",
-     "intro": "Nivå 2. Nöten ligger ovanför. Sväng först, kör sedan framåt.",
+     "intro": "Bana 2. Nöten ligger ovanför. Sväng först, kör sedan framåt.",
      "start": {
       "x": 2,
       "y": 5,
@@ -83,7 +83,7 @@
     {
      "nr": 3,
      "namn": "Sväng höger",
-     "intro": "Nivå 3. Nöten ligger snett nedåt. Kör, sväng och kör igen.",
+     "intro": "Bana 3. Nöten ligger snett nedåt. Kör, sväng och kör igen.",
      "start": {
       "x": 0,
       "y": 0,
@@ -107,7 +107,7 @@
     {
      "nr": 4,
      "namn": "Vänd om",
-     "intro": "Nivå 4. Nöten ligger bakom Kottenboten. Två svängar vänder den om.",
+     "intro": "Bana 4. Nöten ligger bakom Kottenboten. Två svängar vänder den om.",
      "start": {
       "x": 5,
       "y": 5,
@@ -129,7 +129,7 @@
     {
      "nr": 5,
      "namn": "Upp till vänster",
-     "intro": "Nivå 5. Kör först, sväng sedan och kör upp till nöten.",
+     "intro": "Bana 5. Kör först, sväng sedan och kör upp till nöten.",
      "start": {
       "x": 0,
       "y": 3,
@@ -158,7 +158,7 @@
     {
      "nr": 6,
      "namn": "Runt stenen",
-     "intro": "Nivå 6. En sten ligger i vägen. Kör runt den.",
+     "intro": "Bana 6. En sten ligger i vägen. Kör runt den.",
      "start": {
       "x": 0,
       "y": 2,
@@ -189,7 +189,7 @@
     {
      "nr": 7,
      "namn": "Genom gången",
-     "intro": "Nivå 7. Stenen spärrar den raka vägen. Hitta en gång runt.",
+     "intro": "Bana 7. Stenen spärrar den raka vägen. Hitta en gång runt.",
      "start": {
       "x": 0,
       "y": 4,
@@ -233,7 +233,7 @@
     {
      "nr": 8,
      "namn": "Runt stenarna",
-     "intro": "Nivå 8. Flera stenar står i vägen. Kör runt dem.",
+     "intro": "Bana 8. Flera stenar står i vägen. Kör runt dem.",
      "start": {
       "x": 0,
       "y": 0,
@@ -294,7 +294,7 @@
     {
      "nr": 9,
      "namn": "Hela vägen över",
-     "intro": "Nivå 9. Nöten ligger i motsatt hörn. Bygg en lång väg.",
+     "intro": "Bana 9. Nöten ligger i motsatt hörn. Bygg en lång väg.",
      "start": {
       "x": 5,
       "y": 0,
@@ -348,7 +348,7 @@
     {
      "nr": 10,
      "namn": "Mellan stenarna",
-     "intro": "Nivå 10. Stenarna står tätt. Kör mellan dem.",
+     "intro": "Bana 10. Stenarna står tätt. Kör mellan dem.",
      "start": {
       "x": 3,
       "y": 5,
@@ -406,7 +406,7 @@
     {
      "nr": 11,
      "namn": "Trappan",
-     "intro": "Nivå 11. Stenarna bildar en trappa. Kör runt dem.",
+     "intro": "Bana 11. Stenarna bildar en trappa. Kör runt dem.",
      "start": {
       "x": 0,
       "y": 5,
@@ -451,7 +451,7 @@
     {
      "nr": 12,
      "namn": "Ut ur ringen",
-     "intro": "Nivå 12. Kottenboten står inringad. Hitta ut först.",
+     "intro": "Bana 12. Kottenboten står inringad. Hitta ut först.",
      "start": {
       "x": 2,
       "y": 2,
@@ -496,7 +496,7 @@
     {
      "nr": 13,
      "namn": "Stenröset",
-     "intro": "Nivå 13. Många stenar. Tänk efter innan du trycker på Kör.",
+     "intro": "Bana 13. Många stenar. Tänk efter innan du trycker på Kör.",
      "start": {
       "x": 0,
       "y": 0,
@@ -552,7 +552,7 @@
     {
      "nr": 14,
      "namn": "Långt bort",
-     "intro": "Nivå 14. Nöten ligger längst bort. Dela upp vägen i bitar.",
+     "intro": "Bana 14. Nöten ligger längst bort. Dela upp vägen i bitar.",
      "start": {
       "x": 5,
       "y": 5,
@@ -610,7 +610,7 @@
     {
      "nr": 15,
      "namn": "Sista hindret",
-     "intro": "Nivå 15. Sista banan. Stenarna ligger i två rader.",
+     "intro": "Bana 15. Sista banan. Stenarna ligger i två rader.",
      "start": {
       "x": 0,
       "y": 3,

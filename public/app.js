@@ -338,7 +338,9 @@ function startaBana(tyst) {
 function startaNiva(nr, tyst) {
   S.bana = nr; S.i = 0;
   skicka('level', nr + 1);
-  $('#banaKnapp').textContent = niva().namn;
+  /* "Nivå 1: rakt fram och sväng" – on a phone only "Nivå 1" (the rest wrapped over the top edge) */
+  const nn = niva().namn.split(':');
+  $('#banaKnapp').innerHTML = nn[0] + (nn[1] ? '<span class="chiplang">:' + nn[1] + '</span>' : '');
   $('#ruta').hidden = true;
   $('#stjarnText').textContent = S.stjarnor[nr];
   startaBana(tyst);
